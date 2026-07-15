@@ -1,12 +1,13 @@
 FROM node:20-alpine AS build
 WORKDIR /app
-COPY package.json ./
-RUN npm install
+COPY package.json package-lock.json ./
+RUN npm ci
 COPY . .
 RUN npm run build
 
-FROM python:3.13-slim
+FROM node:20-alpine
 WORKDIR /app
 COPY --from=build /app/dist /app
 EXPOSE 3000
-CMD ["python", "-m", "http.server", "3000"]
+RUN npm install -g http-server
+CMD ["http-server", "-p", "3000", "--cors"]

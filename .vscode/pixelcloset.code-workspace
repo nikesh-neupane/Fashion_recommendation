@@ -1,0 +1,32 @@
+{
+  "folders": [
+    {
+      "path": ".",
+      "name": "PixelCloset"
+    },
+    {
+      "path": "backend",
+      "name": "Backend (FastAPI)"
+    },
+    {
+      "path": "frontend",
+      "name": "Frontend (React)"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "black",
+    "[python]": {
+      "editor.defaultFormatter": "ms-python.python",
+      "editor.formatOnSave": true
+    },
+    "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode",
+      "editor.formatOnSave": true
+    },
+    "docker.enableDebugSupport": true,
+    "git.ignoreLimitWarning": true
+  }
+}

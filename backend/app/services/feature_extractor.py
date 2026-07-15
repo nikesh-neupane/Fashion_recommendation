@@ -5,13 +5,12 @@ import io
 import logging
 
 import numpy as np
+from app.config import settings
 from numpy.linalg import norm
 from PIL import Image
 from tensorflow.keras.applications.efficientnet import EfficientNetB3, preprocess_input
 from tensorflow.keras.layers import GlobalMaxPooling2D
 from tensorflow.keras.models import Model
-
-from app.config import settings
 
 logger = logging.getLogger(__name__)
 

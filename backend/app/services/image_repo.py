@@ -4,11 +4,10 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-from sqlalchemy import func, select, text
-from sqlalchemy.ext.asyncio import AsyncSession
-
 from app.config import settings
 from app.models import Embedding, FineTuneEmbedding
+from sqlalchemy import func, select, text
+from sqlalchemy.ext.asyncio import AsyncSession
 
 _styles: dict[str, dict] | None = None
 _json_dir: Path | None = None
